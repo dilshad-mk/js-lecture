@@ -1,0 +1,1200 @@
+JS PROBLEMS:- CODE THREADE LECTURE NUMBER UPTO 30 
+
+
+
+act as a mentor  or a trainer who trying to make me good in js . as the part of it give me some work on it  on this format :-15 problems on a lecture and after all problems lastly a project that uses all js features that studied on that lecture. lectures are :-1.variables .2string 3.decelaration of variable & initialization .4.comments 5.scpe 6.data types and operators .7.if , if else ,if else if. switch , if else ladder 8.for loop while loop , do while loop 9.function 10.number ,precision value  11. string & its methods and operations 12.date 13.array, methods of array and operations 14.object , array of object  15.for of & for in loop 16.rest & spread 17.for each 18.arrow function 19.map,filter,reduce
+
+Perfect 👍
+I’ll act as your JavaScript mentor/trainer.
+I’ll give you practice-oriented work, gradually increasing difficulty, exactly in the format you asked.
+
+👉 How you should use this
+
+Solve problems without copy-paste
+
+Use console.log() first, then try UI later
+
+After finishing one lecture, move to the next
+
+Do the project only after solving all 15 problems
+
+📘 LECTURE 1: Variables (var, let, const)
+🧠 Goal
+
+Understand how variables store data and how reassignment works.
+
+✅ 15 Problems
+
+Declare a variable name and store your name. Print it.
+
+Declare age and print: My age is 21
+
+Create two variables a and b, assign numbers, print their sum.
+
+Change the value of a variable after declaration and print both values.
+
+Use let to store a city name.
+
+Use const to store your country.
+
+Try reassigning a const variable. What happens?
+
+Store your favorite color in a variable and print it.
+
+Declare three variables in one line.
+
+Swap two variables’ values.
+
+Store result of 10 + 20 in a variable.
+
+Store boolean value true in a variable.
+
+Create a variable without value. Print it.
+
+Check the type of a variable using typeof.
+
+Store your height in cm and print it.
+
+🛠 Mini Project (Lecture 1)
+
+Profile Info Logger
+
+Store name, age, city, and profession in variables
+
+Print them in a formatted way using console.log
+
+📘 LECTURE 2: Strings
+🧠 Goal
+
+Understand text data and string handling.
+
+✅ 15 Problems
+
+Create a string variable and print it.
+
+Print length of a string.
+
+Combine first name and last name.
+
+Print string in uppercase.
+
+Print string in lowercase.
+
+Access first character of a string.
+
+Access last character of a string.
+
+Check if a string includes a word.
+
+Replace a word in a string.
+
+Trim extra spaces from a string.
+
+Split a sentence into words.
+
+Join two strings with space.
+
+Print "Hello, Dilshad!" using variables.
+
+Convert number to string.
+
+Compare two strings.
+
+🛠 Mini Project
+
+Greeting Generator
+
+Take a name variable
+
+Print Hello <name>, welcome to JavaScript
+
+📘 LECTURE 3: Declaration & Initialization
+🧠 Goal
+
+Understand difference between declaring and initializing variables.
+
+✅ 15 Problems
+
+Declare a variable without initializing.
+
+Initialize it later.
+
+Print value before initialization.
+
+Declare multiple variables without values.
+
+Initialize all later.
+
+Use let and const properly.
+
+Show redeclaration error.
+
+Reassign let variable.
+
+Try reassigning const.
+
+Initialize with expression.
+
+Initialize string later.
+
+Initialize number later.
+
+Initialize boolean later.
+
+Log all initialized values.
+
+Explain difference using comments.
+
+🛠 Mini Project
+
+Student Data Setup
+
+Declare variables first
+
+Initialize them later
+
+Print student details
+
+📘 LECTURE 4: Comments
+🧠 Goal
+
+Write clean, readable code.
+
+✅ 15 Problems
+
+Write single-line comment.
+
+Write multi-line comment.
+
+Comment a variable declaration.
+
+Comment a function.
+
+Disable a line using comment.
+
+Write TODO comment.
+
+Explain code using comments.
+
+Comment console logs.
+
+Comment math operation.
+
+Comment string logic.
+
+Use comments to divide sections.
+
+Write comment for variable purpose.
+
+Write header comment.
+
+Write footer comment.
+
+Comment debugging info.
+
+🛠 Mini Project
+
+Well-Commented Calculator Logic
+
+Write calculator logic
+
+Add comments for every step
+
+📘 LECTURE 5: Scope (Global, Block, Function)
+✅ 15 Problems
+
+Declare global variable.
+
+Access global inside function.
+
+Declare block variable.
+
+Try accessing block variable outside.
+
+Function scope example.
+
+var vs let scope.
+
+Shadowing variable.
+
+Nested blocks.
+
+Function inside function.
+
+Scope chain example.
+
+Change global from function.
+
+Block inside loop.
+
+Scope with if.
+
+Scope with for.
+
+Explain scope using comments.
+
+🛠 Mini Project
+
+Login Status Checker
+
+Global login state
+
+Function to change state
+
+Block-level validation
+
+📘 LECTURE 6–19 (Overview – next steps)
+
+I’ll give detailed problem sets + projects for each of these next:
+
+Data types & operators
+
+Conditions (if / switch)
+
+Loops
+
+Functions
+
+Numbers & precision
+
+String methods
+
+Date
+
+Arrays
+
+Objects & array of objects
+
+for…of & for…in
+
+Rest & Spread
+
+forEach
+
+Arrow functions
+
+map, filter, reduce
+
+🎯 FINAL MEGA PROJECT (after Lecture 19)
+
+Advanced Expense Tracker App
+Uses:
+
+Variables, scope
+
+Conditions & loops
+
+Functions & arrow functions
+
+Arrays & objects
+
+map / filter / reduce
+
+Date handling
+
+Rest & spread
+
+forEach
+
+DOM manipulation
+
+👉 This will be portfolio-ready and interview-useful
+
+📌 Next Step
+
+Reply with:
+👉 “Start Lecture 6”
+or
+👉 “Give Lecture 7 now”
+
+I’ll guide you step-by-step like a real trainer 💪
+
+Start Lecture 6”
+
+Great choice, Dilshad 👍
+Now we move into a VERY IMPORTANT lecture for interviews and real projects.
+
+📘 LECTURE 6: Data Types & Operators (JavaScript)
+🧠 Goal of this Lecture
+
+By the end of this lecture, you should be able to:
+
+Identify all JS data types
+
+Use operators correctly
+
+Avoid common beginner mistakes
+
+Write clean logical expressions
+
+🔹 PART 1: JavaScript Data Types
+📌 Primitive Data Types
+
+String
+
+Number
+
+Boolean
+
+Undefined
+
+Null
+
+Symbol
+
+BigInt
+
+📌 Non-Primitive (Reference) Types
+
+Object
+
+Array
+
+Function
+
+🔹 PART 2: Operators in JavaScript
+📌 Operator Categories
+
+Arithmetic → + - * / % **
+
+Assignment → = += -= *=
+
+Comparison → == === != !== > < >= <=
+
+Logical → && || !
+
+Unary → typeof ++ --
+
+Ternary → condition ? true : false
+
+✅ PRACTICE WORK (15 Problems)
+
+⚠️ Rule: Use console.log() for all outputs
+
+🔸 Data Types Problems
+
+Create variables of each primitive data type and print them.
+
+Use typeof to check type of:
+
+string
+
+number
+
+boolean
+
+Declare a variable but don’t assign value. Check its type.
+
+Assign null to a variable. Check its type. (Observe output)
+
+Create an array and check its type.
+
+Create an object and check its type.
+
+Create a function and check its type.
+
+Convert number to string and print its type.
+
+Convert string "123" to number.
+
+Check if NaN is a number using typeof.
+
+🔸 Operators Problems
+
+Take two numbers and perform:
+
+addition
+
+subtraction
+
+multiplication
+
+division
+
+modulus
+
+Compare 5 == "5" and 5 === "5". Print results.
+
+Use logical operators to check:
+
+age > 18 AND hasVoterId
+
+Use OR (||) to check login via email or phone.
+
+Use ternary operator to check if number is even or odd.
+
+🛠 MINI PROJECT (Lecture 6)
+🎯 Project: User Eligibility Checker
+📌 Requirements
+
+Store:
+
+name (string)
+
+age (number)
+
+hasID (boolean)
+
+Conditions:
+
+Age must be ≥ 18
+
+Must have ID
+
+Use:
+
+Data types
+
+Comparison operators
+
+Logical operators
+
+Ternary operator
+
+Output message:
+
+"User is eligible"
+or
+"User is not eligible"
+
+🧪 Bonus Challenge (Optional 💪)
+
+Convert age input (string) into number
+
+Validate incorrect values using typeof
+
+🧠 Interview Tips (IMPORTANT)
+
+typeof null → "object" (JS bug ❗)
+
+Use === instead of ==
+
+Arrays are objects
+
+NaN type is number
+
+📌 Your Task
+
+Solve all 15 problems
+
+Complete Mini Project
+
+Send me:
+
+❓ doubts OR
+
+✅ code snippets OR
+
+🔥 ask for Lecture 7
+
+When you’re ready, say:
+👉 “Lecture 7 please”
+
+I’m training you for real JS skills, not just theory 💪
+
+Lecture 7 please”
+
+Perfect 👍
+This lecture is CORE JavaScript logic.
+If you master this, 50% of JS interviews + real-world logic becomes easy.
+
+📘 LECTURE 7: Conditional Statements
+
+if, if else, if else if, switch, if-else ladder
+
+🧠 Goal of this Lecture
+
+You will learn:
+
+How JavaScript makes decisions
+
+When to use which condition
+
+Writing clean & readable logic
+
+Avoiding nested-condition mess
+
+🔹 1. if Statement
+
+Runs code only if condition is true
+
+if (age >= 18) {
+  console.log("Eligible to vote");
+}
+
+🔹 2. if else
+
+Two-way decision
+
+if (isLoggedIn) {
+  console.log("Welcome");
+} else {
+  console.log("Please login");
+}
+
+🔹 3. if else if (Multiple conditions)
+if (marks >= 90) {
+  grade = "A";
+} else if (marks >= 75) {
+  grade = "B";
+} else {
+  grade = "C";
+}
+
+🔹 4. If–Else Ladder
+
+Chain of conditions evaluated top to bottom
+
+🔹 5. switch Statement
+
+Best when checking same variable against multiple values
+
+switch(day) {
+  case 1: console.log("Monday"); break;
+  case 2: console.log("Tuesday"); break;
+  default: console.log("Invalid day");
+}
+
+✅ PRACTICE WORK (15 Problems)
+
+⚠️ Rule: Use only conditions, no loops yet.
+
+🔸 Basic Conditions
+
+Check if a number is positive.
+
+Check if a number is negative or zero.
+
+Check if a number is even or odd.
+
+Check if age ≥ 18 (vote eligibility).
+
+Check if username is empty.
+
+🔸 if else if Problems
+
+Given marks, print grade:
+
+≥90 → A
+
+≥75 → B
+
+≥60 → C
+
+else → Fail
+
+Traffic signal:
+
+red → stop
+
+yellow → wait
+
+green → go
+
+Check temperature:
+
+35 → hot
+
+20–35 → normal
+
+<20 → cold
+
+Electricity bill slab:
+
+≤100 units → low
+
+≤300 → medium
+
+300 → high
+
+Login system:
+
+correct email & password → success
+
+else → error
+
+🔸 switch Problems
+
+Print weekday name from number (1–7).
+
+Simple calculator using switch:
+
++, −, ×, ÷
+
+Browser detection:
+
+chrome, firefox, edge
+
+Month name from number.
+
+User role:
+
+admin, user, guest
+
+🛠 MINI PROJECT (Lecture 7)
+🎯 Project: Student Result System
+📌 Requirements
+
+Variables:
+
+name
+
+marks
+
+Conditions:
+
+≥90 → A+
+
+≥75 → A
+
+≥60 → B
+
+≥40 → C
+
+else → Fail
+
+Print:
+
+"Student Dilshad scored 82 and got grade A"
+
+🔥 Bonus Challenge (Real-World Logic)
+
+Add pass/fail status
+
+Validate marks (0–100)
+
+Handle invalid input
+
+🧠 Interview Tips (VERY IMPORTANT)
+
+Order matters in if else if
+
+switch is faster for fixed values
+
+Always use default in switch
+
+Avoid deep nesting → readability matters
+
+📌 Your Task
+
+Solve all 15 problems
+
+Complete mini project
+
+Share your solution or doubts
+
+When ready, say:
+👉 “Lecture 8 please”
+
+I’m training you to think like a JS developer, not just write syntax 💪
+
+“Lecture 8 to 19 please” 
+
+Alright Dilshad 💪
+From here, we level you up from beginner → real JS developer.
+I’ll give Lecture 8 → 19, each with 15 problems + 1 mini project, exactly like a trainer.
+
+⚠️ Important rule:
+Do NOT skip problems. JS skill = problem solving, not watching.
+
+📘 LECTURE 8: Loops
+
+for, while, do…while
+
+🧠 Goal
+
+Repeat logic efficiently.
+
+✅ 15 Problems
+
+Print numbers 1–10 using for
+
+Print even numbers 1–20
+
+Print odd numbers 1–20
+
+Sum of numbers 1–10
+
+Reverse numbers 10–1
+
+Print table of 5
+
+Count digits of a number
+
+Find factorial of a number
+
+Print first 10 multiples of 3
+
+Loop through string characters
+
+Use while to print 1–10
+
+Use do while at least once
+
+Print numbers divisible by 5
+
+Break loop at 7
+
+Skip number 5 using continue
+
+🛠 Mini Project
+
+Number Analyzer
+
+Loop 1–100
+
+Print even, odd, divisible by 3
+
+📘 LECTURE 9: Functions
+🧠 Goal
+
+Reuse logic, clean code.
+
+✅ 15 Problems
+
+Function to print name
+
+Function to add two numbers
+
+Function to find square
+
+Function to check even/odd
+
+Function to find max of two numbers
+
+Function with return value
+
+Function without return
+
+Function with default parameter
+
+Function calling another function
+
+Function to reverse string
+
+Function to count characters
+
+Function to calculate total marks
+
+Function expression
+
+Anonymous function
+
+Function scope example
+
+🛠 Mini Project
+
+Simple Calculator (Functions only)
+
+📘 LECTURE 10: Numbers & Precision
+✅ 15 Problems
+
+Convert string to number
+
+Round a number
+
+Floor value
+
+Ceil value
+
+Fix decimal to 2 places
+
+Check NaN
+
+Generate random number
+
+Random number 1–10
+
+Absolute value
+
+Max of numbers
+
+Min of numbers
+
+Power calculation
+
+Square root
+
+Compare decimals
+
+Precision issue example
+
+🛠 Mini Project
+
+Random OTP Generator (4-digit)
+
+📘 LECTURE 11: String Methods
+✅ 15 Problems
+
+Length of string
+
+toUpperCase
+
+toLowerCase
+
+includes
+
+startsWith
+
+endsWith
+
+replace
+
+replaceAll
+
+slice
+
+substring
+
+split
+
+trim
+
+concat
+
+charAt
+
+indexOf
+
+🛠 Mini Project
+
+Password Strength Checker
+
+📘 LECTURE 12: Date
+✅ 15 Problems
+
+Get current date
+
+Get current year
+
+Get month
+
+Get day
+
+Get hours
+
+Get minutes
+
+Get seconds
+
+Format date
+
+Compare dates
+
+Age calculator
+
+Days left in year
+
+Get weekday name
+
+Set custom date
+
+Timestamp
+
+Difference between two dates
+
+🛠 Mini Project
+
+Age Calculator App
+
+📘 LECTURE 13: Arrays
+✅ 15 Problems
+
+Create array
+
+Access elements
+
+Add element (push)
+
+Remove last (pop)
+
+Remove first (shift)
+
+Add first (unshift)
+
+Length of array
+
+Loop array
+
+Find max
+
+Find min
+
+Sum of array
+
+Reverse array
+
+Sort array
+
+Check includes
+
+Join array
+
+🛠 Mini Project
+
+Todo List (Console based)
+
+📘 LECTURE 14: Objects & Array of Objects
+✅ 15 Problems
+
+Create object
+
+Access property
+
+Add property
+
+Delete property
+
+Object methods
+
+Nested object
+
+Loop object
+
+Array of objects
+
+Access object inside array
+
+Add new object
+
+Update value
+
+Find object
+
+Filter objects
+
+Count properties
+
+Object destructuring
+
+🛠 Mini Project
+
+Student Management System
+
+📘 LECTURE 15: for…of & for…in
+✅ 15 Problems
+
+for…of on array
+
+for…of on string
+
+for…in on object
+
+Difference example
+
+Sum array using for…of
+
+Print keys
+
+Print values
+
+Nested loops
+
+Loop array of objects
+
+Skip values
+
+Break loop
+
+Count properties
+
+Print index
+
+Convert object to array
+
+Practice mix
+
+🛠 Mini Project
+
+Inventory Viewer
+
+📘 LECTURE 16: Rest & Spread
+✅ 15 Problems
+
+Spread array
+
+Copy array
+
+Merge arrays
+
+Spread object
+
+Copy object
+
+Update object
+
+Rest parameters
+
+Sum using rest
+
+Function with rest
+
+Clone array
+
+Clone object
+
+Avoid mutation
+
+Combine objects
+
+Rest with destructuring
+
+Spread with function call
+
+🛠 Mini Project
+
+Cart Price Calculator
+
+📘 LECTURE 17: forEach
+✅ 15 Problems
+
+forEach print
+
+Sum using forEach
+
+Multiply values
+
+Print index
+
+Modify array
+
+Loop objects
+
+Count values
+
+Uppercase strings
+
+Price total
+
+Find even numbers
+
+Nested forEach
+
+Log formatted output
+
+Skip condition
+
+Compare forEach vs loop
+
+Practice mix
+
+🛠 Mini Project
+
+Expense Logger
+
+📘 LECTURE 18: Arrow Functions
+✅ 15 Problems
+
+Arrow function syntax
+
+One-line return
+
+Arrow with parameters
+
+Arrow without params
+
+Arrow returning object
+
+Compare normal vs arrow
+
+Arrow with array
+
+Arrow with map
+
+Arrow with filter
+
+Arrow with reduce
+
+Arrow inside object
+
+Callback example
+
+Short syntax
+
+Arrow with ternary
+
+Practice mix
+
+🛠 Mini Project
+
+Utility Functions Library
+
+📘 LECTURE 19: map, filter, reduce (🔥 MOST IMPORTANT)
+✅ 15 Problems
+
+map double numbers
+
+map names uppercase
+
+filter even numbers
+
+filter age >18
+
+reduce sum
+
+reduce max
+
+reduce min
+
+Total price cart
+
+Count occurrences
+
+Flatten array
+
+Chain map + filter
+
+Chain filter + reduce
+
+Extract property
+
+Convert array to object
+
+Real-world example
+
+🛠 FINAL MINI PROJECT
+
+Expense Tracker Logic
+
+Transactions array
+
+Filter income/expense
+
+Calculate total
+
+Monthly summary
+
+🚀 FINAL MEGA PROJECT (Portfolio Ready)
+Personal Finance Manager
+
+Uses EVERY lecture from 1–19
+
+Conditions
+
+Loops
+
+Functions
+
+Arrays & objects
+
+map/filter/reduce
+
+Date
+
+Arrow functions
+
+Rest & spread
+
+🔥 This is INTERVIEW-LEVEL PROJECT
+
+📌 What I want from you
+
+Reply with ONE of these:
+
+✅ “Start Lecture 8 in detail”
+
+🧠 “Give solutions for Lecture 8 problems”
+
+🚀 “Start final project guidance”
+
+I’m training you seriously — stay consistent and you’ll feel JS becoming easy
